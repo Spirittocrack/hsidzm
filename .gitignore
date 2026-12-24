@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.env
+/data
+/fixtures/private
+node_modules
+dist
+*.log
+.DS_Store
+.gstack/
+.local/
+reel-studio/public/
